@@ -24,7 +24,7 @@ http://<feed-system-ip>:8754/flights.json
 
 ## 🔁 通信構成図
 
-![]()
+![通信構成図](https://github.com/user-attachments/assets/4a06857d-7a0a-41b7-9abd-190dee444b6a)
 ---
 
 ## ⚙️ 必要なもの
